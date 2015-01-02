@@ -31,5 +31,5 @@ The goals:
   * **Fulfill the goal!**
     Despite all of these pretty words, it's important to remember this - don't lose sight of the goal! Using the house analogy (sorry!), what if we took everything above too seriously? We'd have a house that has skyscraper supports, earthquake bearings, extra rooms, a dedicated stairwell... yikes! This can certainly happen with software/hardware projects, too! At the end of the day, the project must fulfill its goal, and no more. Along the way, the project will have to add things to fulfill the goal - but only if it fulfills it! And while dependencies are being added, future extensibility can be considered while designing them, within reason.  
       
-    **In short, here's a new acronym:** FOGS - Fulfill Original Goals, Stupid!
+    **In short, fulfill the original goals!
 
